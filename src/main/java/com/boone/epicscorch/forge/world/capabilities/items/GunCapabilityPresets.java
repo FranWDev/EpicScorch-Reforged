@@ -18,8 +18,10 @@ import yesman.epicfight.world.capabilities.item.RangedWeaponCapability;
 public class GunCapabilityPresets {
    public static final Function<Item, Builder> PISTOL = item -> ((RangedWeaponCapability.Builder) RangedWeaponCapability.builder())
       .addAnimationsModifier(LivingMotions.IDLE, Animations.BIPED_HOLD_PISTOL)
+      .addAnimationsModifier(LivingMotions.ANGRY, Animations.BIPED_HOLD_PISTOL)
       .addAnimationsModifier(LivingMotions.KNEEL, Animations.BIPED_HOLD_PISTOL)
       .addAnimationsModifier(LivingMotions.WALK, Animations.BIPED_WALK_PISTOL)
+      .addAnimationsModifier(LivingMotions.CHASE, Animations.BIPED_WALK_PISTOL)
       .addAnimationsModifier(LivingMotions.RUN, Animations.BIPED_RUN_PISTOL)
       .addAnimationsModifier(LivingMotions.SNEAK, Animations.BIPED_SNEAK_PISTOL)
       .addAnimationsModifier(LivingMotions.SWIM, Animations.BIPED_HOLD_PISTOL)
@@ -39,8 +41,10 @@ public class GunCapabilityPresets {
 
    public static final Function<Item, Builder> RIFLE = item -> ((RangedWeaponCapability.Builder) RangedWeaponCapability.builder())
       .addAnimationsModifier(LivingMotions.IDLE, Animations.BIPED_HOLD_RIFLE)
+      .addAnimationsModifier(LivingMotions.ANGRY, Animations.BIPED_HOLD_RIFLE)
       .addAnimationsModifier(LivingMotions.KNEEL, Animations.BIPED_HOLD_RIFLE)
       .addAnimationsModifier(LivingMotions.WALK, Animations.BIPED_WALK_RIFLE)
+      .addAnimationsModifier(LivingMotions.CHASE, Animations.BIPED_WALK_RIFLE)
       .addAnimationsModifier(LivingMotions.RUN, Animations.BIPED_RUN_RIFLE)
       .addAnimationsModifier(LivingMotions.SNEAK, Animations.BIPED_SNEAK_RIFLE)
       .addAnimationsModifier(LivingMotions.SWIM, Animations.BIPED_HOLD_RIFLE)
@@ -60,8 +64,10 @@ public class GunCapabilityPresets {
 
    public static final Function<Item, Builder> BAZOOKA = item -> ((RangedWeaponCapability.Builder) RangedWeaponCapability.builder())
       .addAnimationsModifier(LivingMotions.IDLE, Animations.BIPED_HOLD_BAZOOKA)
+      .addAnimationsModifier(LivingMotions.ANGRY, Animations.BIPED_HOLD_BAZOOKA)
       .addAnimationsModifier(LivingMotions.KNEEL, Animations.BIPED_HOLD_BAZOOKA)
       .addAnimationsModifier(LivingMotions.WALK, Animations.BIPED_WALK_BAZOOKA)
+      .addAnimationsModifier(LivingMotions.CHASE, Animations.BIPED_WALK_BAZOOKA)
       .addAnimationsModifier(LivingMotions.RUN, Animations.BIPED_RUN_BAZOOKA)
       .addAnimationsModifier(LivingMotions.SNEAK, Animations.BIPED_SNEAK_BAZOOKA)
       .addAnimationsModifier(LivingMotions.SWIM, Animations.BIPED_HOLD_BAZOOKA)
@@ -81,8 +87,10 @@ public class GunCapabilityPresets {
 
    public static final Function<Item, Builder> MINI_GUN = item -> ((RangedWeaponCapability.Builder) RangedWeaponCapability.builder())
       .addAnimationsModifier(LivingMotions.IDLE, Animations.BIPED_HOLD_MINI_GUN)
+      .addAnimationsModifier(LivingMotions.ANGRY, Animations.BIPED_HOLD_MINI_GUN)
       .addAnimationsModifier(LivingMotions.KNEEL, Animations.BIPED_HOLD_MINI_GUN)
       .addAnimationsModifier(LivingMotions.WALK, Animations.BIPED_WALK_MINI_GUN)
+      .addAnimationsModifier(LivingMotions.CHASE, Animations.BIPED_WALK_MINI_GUN)
       .addAnimationsModifier(LivingMotions.RUN, Animations.BIPED_RUN_MINI_GUN)
       .addAnimationsModifier(LivingMotions.SNEAK, Animations.BIPED_SNEAK_MINI_GUN)
       .addAnimationsModifier(LivingMotions.SWIM, Animations.BIPED_HOLD_MINI_GUN)
