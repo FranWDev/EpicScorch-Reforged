@@ -1,6 +1,5 @@
 package com.boone.epicscorch.forge.world.capabilities.items;
 
-import java.lang.reflect.Method;
 import net.minecraft.core.Direction;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.Item;
@@ -31,24 +30,9 @@ public class GunCapabilityProvider implements ICapabilityProvider, NonNullSuppli
           if (loc != null) registryPath = loc.getPath().toLowerCase();
       } catch (Exception ignored) {}
 
-      try {
-          Method getGunMethod = item.getClass().getMethod("getModifiedGun", ItemStack.class);
-          Object gun = getGunMethod.invoke(item, itemStack);
-          Object general = gun.getClass().getMethod("getGeneral").invoke(gun);
-          Object grip = general.getClass().getMethod("getGripType", ItemStack.class).invoke(general, itemStack);
-          
-          Method idMethod = grip.getClass().getMethod("id");
-          Object idObj = idMethod.invoke(grip);
-          
-          if (idObj instanceof ResourceLocation loc) {
-              gripType = loc.getPath().toUpperCase();
-          } else {
-              gripType = idObj.toString().toUpperCase();
-              if (gripType.contains(":")) {
-                  gripType = gripType.substring(gripType.lastIndexOf(":") + 1);
-              }
-          }
-      } catch (Exception e) {
+      if (item instanceof GunItem gunItem) {
+          gripType = gunItem.getModifiedGun(itemStack).getGeneral().getGripType(itemStack).id().getPath().toUpperCase();
+      } else {
           if (registryPath.contains("pistol") || registryPath.contains("revolver") || registryPath.contains("spirulida") || registryPath.contains("hand_cannon")) {
               gripType = "ONE_HANDED";
           } else if (registryPath.contains("rifle") || registryPath.contains("musket") || registryPath.contains("carbine") || registryPath.contains("shotgun") || registryPath.contains("blunderbuss") || registryPath.contains("longarm")) {
