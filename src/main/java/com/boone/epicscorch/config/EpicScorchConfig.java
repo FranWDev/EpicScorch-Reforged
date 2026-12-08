@@ -19,6 +19,7 @@ public class EpicScorchConfig {
     public static final ForgeConfigSpec.BooleanValue CANCEL_AIM_ON_ACTION;
     public static final ForgeConfigSpec.BooleanValue FORCE_CANCEL_AIM_WHILE_SPRINTING;
     public static final ForgeConfigSpec.IntValue STAMINA_REGEN_DELAY;
+    public static final ForgeConfigSpec.BooleanValue ALLOW_GUNNER_CLOSE_MELEE;
 
     static {
         ForgeConfigSpec.Builder builder = new ForgeConfigSpec.Builder();
@@ -58,6 +59,10 @@ public class EpicScorchConfig {
         STAMINA_REGEN_DELAY = builder
                 .comment("Delay (in ticks) before stamina starts regenerating after firing (20 ticks = 1 second). Default: 30 (1.5s)")
                 .defineInRange("staminaRegenDelay", 30, 0, 100);
+
+        ALLOW_GUNNER_CLOSE_MELEE = builder
+                .comment("Allows mobs holding Scorched Guns firearms to perform Epic Fight melee attacks when very close to their target (<= 2.5 blocks). If false, they only shoot.")
+                .define("allowGunnerCloseMelee", true);
 
         builder.pop();
         SPEC = builder.build();
