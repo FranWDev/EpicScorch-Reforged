@@ -28,7 +28,10 @@
       "walk": "epicscorch:biped/living/walk_rifle",
       "swim": "epicscorch:biped/living/hold_rifle",
       "kneel": "epicscorch:biped/living/hold_rifle",
-      "sit": "epicscorch:biped/living/hold_rifle"
+      "sit": "epicscorch:biped/living/hold_rifle",
+      "chase": "epicscorch:biped/living/walk_rifle",
+      "mount": "epicscorch:biped/living/hold_rifle",
+      "angry": "epicscorch:biped/living/hold_rifle"
     }
   },
   "hit_sound": "epicfight:entity.hit.blunt_hard",

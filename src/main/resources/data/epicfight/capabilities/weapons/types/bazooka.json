@@ -28,7 +28,10 @@
       "walk": "epicscorch:biped/living/hold_bazooka",
       "swim": "epicscorch:biped/living/hold_bazooka",
       "kneel": "epicscorch:biped/living/hold_bazooka",
-      "sit": "epicscorch:biped/living/hold_bazooka"
+      "sit": "epicscorch:biped/living/hold_bazooka",
+      "chase": "epicscorch:biped/living/walk_bazooka",
+      "mount": "epicscorch:biped/living/hold_bazooka",
+      "angry": "epicscorch:biped/living/hold_bazooka"
     }
   },
   "hit_sound": "epicfight:entity.hit.blunt_hard",
